@@ -1,10 +1,19 @@
 # STATUS-SEKJEN.md - ringkasan pagi (dirawat Admin HIFDI; update tiap selesai kerjaan penting)
 
-**Update terakhir:** 20 Nov 2026 (HIFDI: article-113 tayang, beban biaya strok dan skrining di fasyankes primer, diolah dari opini Prof. Akbar di Harian Waspada)
+**Update terakhir:** 7 Des 2026 (HIFDI: article-114 tayang, opini Repil Ansen soal JKN kritis dan reformasi pembiayaan layanan primer)
 
-Portal berita HIFDI: 108 artikel internal. Nomor tertinggi article-113.
+Portal berita HIFDI: 109 artikel internal. Nomor tertinggi article-114.
 
 ## Artikel terakhir
+
+- **article-114** (Advokasi, 7 Des 2026): "JKN Kritis, Minta Disuntik: Sampai Kapan Suntikan Dana Menjadi Solusi?" Naskah kiriman Repil Ansen, Pengurus Pusat HIFDI, dimuat utuh 590 kata. Naskah aslinya satu blok, diberi empat subjudul dari kalimat penulis sendiri.
+- Isi: dana Rp20 triliun dua tahap untuk BPJS, tahap pertama habis untuk klaim faskes; kritik orientasi pembiayaan yang condong ke layanan kuratif; kapitasi FKTP dan insentif Prolanis dinilai belum sebanding; belum ada peta jalan pembiayaan JKN.
+- Verifikasi: ANTARA 28 Sep 2026 (Rp20 triliun dua tahap), Bloomberg Technoz 28 Okt 2026 (dana Rp10 triliun diterima 14 Okt, Rp5,1 triliun terpakai sampai 23 Okt), Permenkes 3/2023 soal kapitasi. Kalimat "terserap seluruhnya pada 28 Oktober" dihaluskan menjadi "pada akhir Oktober 2026" karena sumber hanya menyebut target penyelesaian akhir Oktober.
+- Status teknis: live https://berita.hifdi.id/article-114/ (HTTP 200), articleCount 109, sitemap memuat 114, beranda hero berganti ke 114.
+- **Distribusi WhatsApp TERTUNDA**: bridge :3002 dalam keadaan menunggu pindai QR (sesi WhatsApp keluar), jadi caption article-114 belum terkirim. wa_state.json masih di 113.
+- Catatan lingkungan: `git push` di sesi ini hanya jalan dengan `HOME=/home/hermes` karena kredensial ada di `/home/hermes/.git-credentials` sementara HOME proses mengarah ke direktori profil.
+
+### Riwayat singkat
 
 - **article-113** (Advokasi, 20 Nov 2026): "Negara Membayar Rp7,2 Triliun untuk Strok, tapi Skriningnya Baru Menyentuh Puskesmas". Diolah dari opini Prof. dr. Muhammad Akbar di Harian Waspada, halaman A6, 18 November 2026. Byline Redaksi Berita HIFDI, 889 kata, catatan redaksi mencantumkan sumber dan bahwa butir tuntutan adalah pengembangan redaksi.
 - Lima sudut yang diangkat: pembiayaan BPJS (9,5 juta kasus, Rp7,2 triliun pada 2025, naik dari Rp2,55 triliun 2019), beban pada usia muda (IHME 19,42 persen lawan jantung iskemik 14,38 persen, 664.000 kasus baru per tahun, kenaikan 100 persen sebelum usia 70 sejak 1990), kesenjangan deteksi (90 persen dapat dicegah, capaian 11,3 persen), skrining jangan hanya di Puskesmas (inti advokasi: klinik pratama dan TPMD mitra JKN), serta tempat kerja dan literasi warga.
